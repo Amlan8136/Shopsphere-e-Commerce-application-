@@ -1,0 +1,50 @@
+.navbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(15,15,19,0.92);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+  height: 70px;
+}
+.nav-inner {
+  height: 70px; display: flex; align-items: center; gap: 1.5rem;
+}
+.nav-logo {
+  font-family: 'Syne', sans-serif; font-size: 1.25rem; font-weight: 800;
+  background: linear-gradient(135deg, #6366f1, #f59e0b);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  white-space: nowrap;
+}
+.nav-search {
+  flex: 1; max-width: 400px; position: relative;
+}
+.nav-search input {
+  width: 100%; background: var(--bg3); border: 1px solid var(--border);
+  border-radius: 8px; padding: 0.5rem 2.5rem 0.5rem 1rem;
+  color: var(--text); font-size: 0.88rem; transition: border-color 0.2s;
+}
+.nav-search input:focus { border-color: var(--primary); }
+.nav-search span { position: absolute; right: 0.8rem; top: 50%; transform: translateY(-50%); font-size: 0.9rem; }
+.nav-actions { display: flex; align-items: center; gap: 1rem; }
+.nav-link { color: var(--muted); font-size: 0.9rem; transition: color 0.2s; }
+.nav-link:hover { color: var(--text); }
+.admin-link { color: var(--primary-light) !important; }
+.nav-cart { position: relative; font-size: 1.2rem; display: flex; align-items: center; }
+.nav-cart .badge { position: absolute; top: -6px; right: -8px; }
+.nav-user { position: relative; }
+.nav-user-btn {
+  background: var(--bg3); border: 1px solid var(--border); color: var(--text);
+  padding: 0.4rem 0.9rem; border-radius: 8px; font-size: 0.85rem;
+  transition: border-color 0.2s;
+}
+.nav-user-btn:hover { border-color: var(--primary); }
+.nav-dropdown {
+  display: none; position: absolute; top: 110%; right: 0; min-width: 160px;
+  background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+  overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.4); z-index: 50;
+}
+.nav-user:hover .nav-dropdown { display: block; }
+.nav-dropdown a, .nav-dropdown button {
+  display: block; width: 100%; text-align: left; padding: 0.7rem 1rem;
+  font-size: 0.88rem; color: var(--muted); background: none; transition: background 0.2s, color 0.2s;
+}
+.nav-dropdown a:hover, .nav-dropdown button:hover { background: var(--bg3); color: var(--text); }

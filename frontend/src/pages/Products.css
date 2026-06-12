@@ -1,0 +1,19 @@
+.products-page { padding: 2rem 0; }
+.products-layout { display: grid; grid-template-columns: 220px 1fr; gap: 2rem; }
+.filter-sidebar { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; height: fit-content; position: sticky; top: 90px; }
+.filter-sidebar h3 { font-size: 1rem; font-weight: 600; margin-bottom: 1.2rem; }
+.filter-group { margin-bottom: 1.5rem; }
+.filter-group h4 { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.6rem; }
+.filter-btn { display: block; width: 100%; text-align: left; background: none; border: none; padding: 0.4rem 0.6rem; border-radius: 6px; color: var(--muted); font-size: 0.88rem; cursor: pointer; transition: all 0.2s; margin-bottom: 0.2rem; }
+.filter-btn:hover { background: var(--bg3); color: var(--text); }
+.filter-btn.active { background: rgba(99,102,241,0.15); color: var(--primary-light); }
+.filter-group input { width: 100%; background: var(--bg3); border: 1px solid var(--border); border-radius: 6px; padding: 0.4rem 0.6rem; color: var(--text); font-size: 0.85rem; display: block; }
+.products-toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.2rem; }
+.results-count { color: var(--muted); font-size: 0.88rem; }
+.sort-select { background: var(--card); border: 1px solid var(--border); color: var(--text); padding: 0.4rem 0.8rem; border-radius: 6px; font-size: 0.85rem; }
+.products-grid-main { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1.2rem; }
+.pagination { display: flex; gap: 0.4rem; justify-content: center; margin-top: 2rem; }
+.page-btn { background: var(--card); border: 1px solid var(--border); color: var(--muted); padding: 0.4rem 0.8rem; border-radius: 6px; cursor: pointer; transition: all 0.2s; }
+.page-btn:hover { border-color: var(--primary); color: var(--text); }
+.page-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+@media (max-width: 768px) { .products-layout { grid-template-columns: 1fr; } .filter-sidebar { position: static; } }
